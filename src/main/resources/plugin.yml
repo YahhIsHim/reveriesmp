@@ -1,0 +1,25 @@
+name: ReverieSMP
+version: '${project.version}'
+main: com.reveriesmp.ReverieSMP
+api-version: '1.21'
+description: Loop abilities, cycles and corruption for ReverieSMP.
+authors: [ReverieSMP]
+
+commands:
+  trust:
+    description: Trust a player so your loop abilities ignore them.
+    usage: /trust <player>
+  untrust:
+    description: Remove a player from your trusted list.
+    usage: /untrust <player>
+  loopability:
+    description: Activate your loop ability.
+    usage: /loopability
+  loop:
+    description: Loop info and admin tools.
+    usage: /loop <info|remove|reroll|set|uncorrupt|corrupt>
+
+permissions:
+  reverie.admin:
+    description: Access to the admin /loop subcommands.
+    default: op

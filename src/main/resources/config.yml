@@ -1,0 +1,28 @@
+# ReverieSMP configuration
+
+# How long a cycle lasts. When it ends every player's loop rerolls
+# (and is guaranteed to differ from the previous one).
+cycle-minutes: 120
+
+# Chance (0.0 - 1.0) of rolling no loop at all.
+no-loop-chance: 0.15
+
+# Players WITH a loop cannot raise shields (loopless players can).
+restrict-shields-to-loopless: true
+
+corruption:
+  death-gain: 50          # % gained when killed by a player
+  kill-loss: 50           # % lost when you kill a player
+  max: 400                # 4 stages x 100%  (8 deaths to a player)
+  warning-at: 360         # 90% of the final bar -> on-screen warning
+  loopless-gain-multiplier: 1.5
+  stage4-command: "ban %player% Your loop has been fully corrupted."
+
+abilities:
+  forward-range: 25
+  pause-radius: 100
+  pause-alt-radius: 10
+  stop-range: 30
+  target-range: 40
+  alter-image-count: 4
+  repeat-damage-multiplier: 1.0
